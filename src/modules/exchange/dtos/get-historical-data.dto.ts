@@ -1,4 +1,4 @@
-import { IsDate, IsOptional, IsString } from "class-validator";
+import { IsDate, IsOptional, IsString } from 'class-validator';
 
 export class GetHistoricalDataDto {
   @IsString()
@@ -6,12 +6,12 @@ export class GetHistoricalDataDto {
 
   @IsString()
   interval: string;
-  
+
   @IsDate()
   @IsOptional()
   startTime?: Date;
-  
+
   @IsDate()
   @IsOptional()
   endTime?: Date;
-} 
+}

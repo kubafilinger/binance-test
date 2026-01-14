@@ -4,7 +4,9 @@ export class FetchMarketDataError extends Error {
     this.name = 'FetchMarketDataError';
   }
 
-  static withSymbol(symbol: string): FetchMarketDataError {
-    return new FetchMarketDataError(`Error related to symbol: ${symbol}`);
+  static withSymbol(symbol: string, message: string): FetchMarketDataError {
+    return new FetchMarketDataError(
+      `Error related to symbol: ${symbol}. ${message}`,
+    );
   }
 }

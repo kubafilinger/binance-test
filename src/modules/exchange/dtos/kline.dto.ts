@@ -11,4 +11,4 @@ export class KlineDto {
   takerBuyBaseAssetVolume: string;
   takerBuyQuoteAssetVolume: string;
   ignore: string;
-} 
+}
